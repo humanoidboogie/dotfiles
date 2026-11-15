@@ -11,7 +11,11 @@ files = ["noctalia.toml"]
 # General
 # https://docs.noctalia.dev/umbriel/configuration/#general
 [general]
-autostart = ["noctalia", "/usr/bin/steam %U -silent"]
+autostart = [
+  "noctalia",
+  "/usr/bin/steam %U -silent",
+  "wl-clip-persist --clipboard regular &"
+]
 show_cheatsheet = false
 
 # ==============================================================================
