@@ -14,6 +14,7 @@ files = ["noctalia.toml"]
 autostart = [
   "noctalia",
   "/usr/bin/steam %U -silent",
+  "dropbox start -i",
   "wl-clip-persist --clipboard regular &"
 ]
 show_cheatsheet = false
