@@ -176,6 +176,10 @@ opacity = 0.85
 match.app_id = "libreoffice-writer"
 opacity = 0.85
 
+[[window_rule]]
+match.app_id = "org.gnome.Calculator"
+default_floating = true
+
 # ==============================================================================
 # Layer rules
 # https://docs.noctalia.dev/umbriel/layer-rules/
