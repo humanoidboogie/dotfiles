@@ -117,6 +117,10 @@ hide_timeout_ms = 0
 "Mod+R" = "window-cycle-primary-extent"
 "Mod+Tab" = { action = "overview-toggle", repeat = false }
 
+# Workspace
+"Mod+WheelUp" = { action = "workspace-previous", repeat = false }
+"Mod+WheelDown" = { action = "workspace-next", repeat = false }
+
 # ==============================================================================
 # Layout
 # https://docs.noctalia.dev/umbriel/layout/
